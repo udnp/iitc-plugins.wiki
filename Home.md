@@ -2,6 +2,6 @@
 
 ## Hello plugin
 
-`hello.user.js` is a hello-world plugin that supports both desktop and mobile.
+`hello.user.js` is a hello-world IITC plugin that supports both desktop browser version and mobile app version.
 
 ## COMM Filter plugin
