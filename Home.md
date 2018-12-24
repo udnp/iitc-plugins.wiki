@@ -1,5 +1,3 @@
-# Welcome to the iitc-plugins wiki!
-
 ## Hello plugin
 
 [`hello.user.js`](https://github.com/udnp/iitc-plugins/blob/master/built/hello.user.js) is a hello-world IITC plugin that supports both desktop browser version and mobile app version.
